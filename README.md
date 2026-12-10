@@ -13,7 +13,7 @@
 <img src="assets/p-now.svg" width="100%" alt="What I'm working on right now" />
 
 <p align="center">
-  <img src="assets/proc-table.svg" width="100%" alt="Right now: MedRec with Stony Brook Hospital at IRS Labs; TA for CSE 581; profiling GPT-2 training on a GPU" />
+  <img src="assets/proc-table.svg" width="100%" alt="Right now: AI-MedInsight with Stony Brook Hospital at IRS Labs; TA for CSE 581; profiling GPT-2 training on a GPU" />
 </p>
 
 <img src="assets/p-services.svg" width="100%" alt="My projects" />
