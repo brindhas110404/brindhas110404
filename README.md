@@ -13,7 +13,7 @@
 <img src="assets/p-now.svg" width="100%" alt="What I'm working on right now" />
 
 <p align="center">
-  <img src="assets/proc-table.svg" width="100%" alt="Right now: AI-MedInsight with Stony Brook Hospital at IRS Labs; TA for CSE 581; profiling GPT-2 training on a GPU" />
+  <img src="assets/proc-table.svg" width="100%" alt="Right now: AI-MedInsight with Stony Brook Hospital at IRS Labs; TA for CSE 581; building an SSD health monitor in C++ and Qt" />
 </p>
 
 <img src="assets/p-services.svg" width="100%" alt="My projects" />
@@ -21,10 +21,10 @@
 <p align="center">
   <a href="https://github.com/brindhas110404/fault-tolerant-distributed-ml-training"><img src="assets/panel-fault.svg" width="49%" alt="fault-tolerant-ml: 2.83x throughput, 94% efficiency, 200 of 200 faults recovered" /></a>
   <a href="https://github.com/brindhas110404/citeseek"><img src="assets/panel-citeseek.svg" width="49%" alt="citeseek: cited answers over research papers, 161,141-paper atlas, 19 tests passing" /></a>
-  <img src="assets/panel-gpu.svg" width="49%" alt="gpu-llm-training-profiler: in progress, repo coming soon" />
+  <img src="assets/panel-ssd.svg" width="49%" alt="ssd-health-monitor: in progress, repo coming soon" />
   <a href="https://github.com/brindhas110404/Distributed-Banking-System-Paxos-2PC"><img src="assets/panel-banking.svg" width="49%" alt="banking-paxos-2pc: Paxos and two-phase commit in Go" /></a>
 </p>
-<p align="center"><sub>click a panel to open the repo (the GPU profiler repo goes public once results are in)</sub></p>
+<p align="center"><sub>click a panel to open the repo (the SSD health monitor repo goes public once the first build works)</sub></p>
 
 <details>
 <summary><code>$ man ring-allreduce</code>  how my distributed trainer works</summary>
@@ -56,7 +56,7 @@ I wrote the Ring-AllReduce from scratch over gRPC. Training survived 200 injecte
 <p align="center">
   <img src="assets/stack.svg" width="100%" alt="Tools: Python, Go, TypeScript, C++, PyTorch, Django, Next.js, React, PostgreSQL, Docker, AWS, Cloudflare, Git, Linux" />
 </p>
-<p align="center"><sub>also: gRPC · Paxos · two-phase commit · RAG · vector search · Gemini · Llama · learning CUDA and Nsight</sub></p>
+<p align="center"><sub>also: gRPC · Paxos · two-phase commit · RAG · vector search · Gemini · Llama · learning Qt 6 and NVMe tooling</sub></p>
 
 <br />
 
