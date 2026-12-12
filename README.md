@@ -57,7 +57,7 @@ I wrote the Ring-AllReduce from scratch over gRPC. Training survived 200 injecte
 <p align="center">
   <img src="assets/stack.svg" width="100%" alt="Tools: Python, Go, TypeScript, C++, PyTorch, Django, Next.js, React, PostgreSQL, Docker, AWS, Cloudflare, Git, Linux" />
 </p>
-<p align="center"><sub>also: gRPC · Paxos · two-phase commit · RAG · vector search · Gemini · Llama · learning Qt 6 and NVMe tooling</sub></p>
+<p align="center"><sub>also: gRPC · Paxos · two-phase commit · LSM trees · CMake · GoogleTest · ASan/TSan · RAG · vector search · Gemini · Llama · learning Qt 6 and NVMe tooling</sub></p>
 
 <br />
 
