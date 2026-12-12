@@ -21,10 +21,10 @@
 <p align="center">
   <a href="https://github.com/brindhas110404/fault-tolerant-distributed-ml-training"><img src="assets/panel-fault.svg" width="49%" alt="fault-tolerant-ml: 2.83x throughput, 94% efficiency, 200 of 200 faults recovered" /></a>
   <a href="https://github.com/brindhas110404/citeseek"><img src="assets/panel-citeseek.svg" width="49%" alt="citeseek: cited answers over research papers, 161,141-paper atlas, 19 tests passing" /></a>
-  <img src="assets/panel-ssd.svg" width="49%" alt="ssd-health-monitor: in progress, repo coming soon" />
+  <a href="https://github.com/brindhas110404/stratakv"><img src="assets/panel-stratakv.svg" width="49%" alt="stratakv: LSM-tree key-value engine in C++20; 200 of 200 kill -9 crash rounds with no acknowledged write lost; 2.03x LevelDB on missing keys" /></a>
   <a href="https://github.com/brindhas110404/Distributed-Banking-System-Paxos-2PC"><img src="assets/panel-banking.svg" width="49%" alt="banking-paxos-2pc: Paxos and two-phase commit in Go" /></a>
 </p>
-<p align="center"><sub>click a panel to open the repo (the SSD health monitor repo goes public once the first build works)</sub></p>
+<p align="center"><sub>click a panel to open the repo</sub></p>
 
 <details>
 <summary><code>$ man ring-allreduce</code>  how my distributed trainer works</summary>
@@ -37,6 +37,7 @@ I wrote the Ring-AllReduce from scratch over gRPC. Training survived 200 injecte
 <summary><code>$ ls ~/services --all</code>  more projects</summary>
 <br />
 
+- ssd-health-monitor (in progress): an SSD health monitor in C++ and Qt; the repo goes public once the first build works.
 - [smartai](https://github.com/brindhas110404/smartai) ([live](https://smartai-omega-two.vercel.app/)): a Gemini planner that routes each request to chat, code, image, voice or vision tools and chains up to three steps.
 - [real-time-vision-assistant](https://github.com/brindhas110404/real-time-vision-assistant): object detection and face recognition streams in Flask with OpenCV, TinyYOLOv3 and dlib.
 - [icu-patient-phenotyping](https://github.com/brindhas110404/icu-patient-phenotyping): clustering MIMIC-IV ICU stays, with prediction leakage called out explicitly (course group project).
