@@ -8,6 +8,7 @@
   <a href="Brindha_Senthilkumar_Resume.pdf"><img src="https://img.shields.io/badge/resume.pdf-0b0f19?style=for-the-badge&logo=readthedocs&logoColor=3fb950" alt="Resume" /></a>
   <a href="mailto:brindhas110404@gmail.com"><img src="https://img.shields.io/badge/email-0b0f19?style=for-the-badge&logo=gmail&logoColor=bc8cff" alt="Email" /></a>
   <a href="https://citeseek.brindhas110404.workers.dev/"><img src="https://img.shields.io/badge/citeseek_live-0b0f19?style=for-the-badge&logo=cloudflare&logoColor=e3b341" alt="Try CiteSeek live" /></a>
+  <a href="https://llm-gateway-z6fa.onrender.com/dashboard"><img src="https://img.shields.io/badge/llm_gateway_live-0b0f19?style=for-the-badge&logo=fastapi&logoColor=ff7eb6" alt="LLM gateway live dashboard" /></a>
 </p>
 
 <img src="assets/p-now.svg" width="100%" alt="What I'm working on right now" />
@@ -20,9 +21,11 @@
 
 <p align="center">
   <a href="https://github.com/brindhas110404/fault-tolerant-distributed-ml-training"><img src="assets/panel-fault.svg" width="49%" alt="fault-tolerant-ml: 2.83x throughput, 94% efficiency, 200 of 200 faults recovered" /></a>
-  <a href="https://github.com/brindhas110404/citeseek"><img src="assets/panel-citeseek.svg" width="49%" alt="citeseek: cited answers over research papers, 161,141-paper atlas, 19 tests passing" /></a>
+  <a href="https://github.com/brindhas110404/citeseek"><img src="assets/panel-citeseek.svg" width="49%" alt="citeseek: cited answers over research papers, Recall@6 78% to 93% with hybrid search, 161,141-paper atlas, 23 tests passing in CI" /></a>
   <a href="https://github.com/brindhas110404/stratakv"><img src="assets/panel-stratakv.svg" width="49%" alt="stratakv: LSM-tree key-value engine in C++20; 200 of 200 kill -9 crash rounds with no acknowledged write lost; 2.03x LevelDB on missing keys" /></a>
   <a href="https://github.com/brindhas110404/Distributed-Banking-System-Paxos-2PC"><img src="assets/panel-banking.svg" width="49%" alt="banking-paxos-2pc: Paxos and two-phase commit in Go" /></a>
+  <a href="https://github.com/brindhas110404/llm-gateway"><img src="assets/panel-gateway.svg" width="49%" alt="llm-gateway: one OpenAI-compatible endpoint with fallback across Gemini and Groq; 77% to 94% answered with 25% of calls failing, 2 ms overhead, cached plans 603 ms to 3 ms, 49 tests passing in CI" /></a>
+  <a href="https://github.com/brindhas110404/smartai"><img src="assets/panel-smartai.svg" width="49%" alt="smartai: a planner on Groq, through the LLM gateway, chains up to 3 tool steps; typical plan 4.7 s to 0.6 s" /></a>
 </p>
 <p align="center"><sub>click a panel to open the repo</sub></p>
 
@@ -38,7 +41,6 @@ I wrote the Ring-AllReduce from scratch over gRPC. Training survived 200 injecte
 <br />
 
 - ssd-health-monitor (in progress): an SSD health monitor in C++ and Qt; the repo goes public once the first build works.
-- [smartai](https://github.com/brindhas110404/smartai) ([live](https://smartai-omega-two.vercel.app/)): a Gemini planner that routes each request to chat, code, image, voice or vision tools and chains up to three steps.
 - [real-time-vision-assistant](https://github.com/brindhas110404/real-time-vision-assistant): object detection and face recognition streams in Flask with OpenCV, TinyYOLOv3 and dlib.
 - [icu-patient-phenotyping](https://github.com/brindhas110404/icu-patient-phenotyping): clustering MIMIC-IV ICU stays, with prediction leakage called out explicitly (course group project).
 - [reelyai](https://github.com/brindhas110404/reelyai): short reels from uploaded media with AI narration and background video jobs.
@@ -57,7 +59,7 @@ I wrote the Ring-AllReduce from scratch over gRPC. Training survived 200 injecte
 <p align="center">
   <img src="assets/stack.svg" width="100%" alt="Tools: Python, Go, TypeScript, C++, CMake, Qt, PyTorch, Gemini, Django, Next.js, React, PostgreSQL, Docker, AWS, Cloudflare, Git, Linux" />
 </p>
-<p align="center"><sub>also: gRPC · Paxos · two-phase commit · LSM trees · GoogleTest · ASan/TSan · RAG · vector search · Llama · learning Qt 6 and NVMe tooling</sub></p>
+<p align="center"><sub>also: gRPC · Paxos · two-phase commit · LSM trees · GoogleTest · ASan/TSan · RAG · vector + BM25 search · Llama · FastAPI · Redis · circuit breakers · Prometheus · Groq · learning Qt 6 and NVMe tooling</sub></p>
 
 <br />
 
