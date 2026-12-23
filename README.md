@@ -25,7 +25,7 @@
   <a href="https://github.com/brindhas110404/stratakv"><img src="assets/panel-stratakv.svg" width="49%" alt="stratakv: LSM-tree key-value engine in C++20; 200 of 200 kill -9 crash rounds with no acknowledged write lost; 2.03x LevelDB on missing keys" /></a>
   <a href="https://github.com/brindhas110404/Distributed-Banking-System-Paxos-2PC"><img src="assets/panel-banking.svg" width="49%" alt="banking-paxos-2pc: Paxos and two-phase commit in Go" /></a>
   <a href="https://github.com/brindhas110404/llm-gateway"><img src="assets/panel-gateway.svg" width="49%" alt="llm-gateway: one OpenAI-compatible endpoint with fallback across Gemini and Groq; 77% to 94% answered with 25% of calls failing, 2 ms overhead, cached plans 603 ms to 3 ms, 49 tests passing in CI" /></a>
-  <a href="https://github.com/brindhas110404/smartai"><img src="assets/panel-smartai.svg" width="49%" alt="smartai: a planner on Groq, through the LLM gateway, chains up to 3 tool steps; typical plan 4.7 s to 0.6 s" /></a>
+  <a href="https://github.com/brindhas110404/smartai"><img src="assets/panel-smartai.svg" width="49%" alt="smartai: a tool-calling agent on Groq, through the LLM gateway, calls code, image or voice tools and checks each result; 12 tests in CI" /></a>
 </p>
 <p align="center"><sub>click a panel to open the repo</sub></p>
 
