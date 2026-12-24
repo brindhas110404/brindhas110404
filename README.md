@@ -21,7 +21,7 @@
 
 <p align="center">
   <a href="https://github.com/brindhas110404/fault-tolerant-distributed-ml-training"><img src="assets/panel-fault.svg" width="49%" alt="fault-tolerant-ml: 2.83x throughput, 94% efficiency, 200 of 200 faults recovered" /></a>
-  <a href="https://github.com/brindhas110404/citeseek"><img src="assets/panel-citeseek.svg" width="49%" alt="citeseek: cited answers over research papers, Recall@6 78% to 93% with hybrid search, 161,141-paper atlas, 23 tests passing in CI" /></a>
+  <a href="https://github.com/brindhas110404/citeseek"><img src="assets/panel-citeseek.svg" width="49%" alt="citeseek: cited answers over research papers, Recall@6 78% to 93% with hybrid search, MCP server for AI agents, 161,141-paper atlas, 27 tests passing in CI" /></a>
   <a href="https://github.com/brindhas110404/stratakv"><img src="assets/panel-stratakv.svg" width="49%" alt="stratakv: LSM-tree key-value engine in C++20; 200 of 200 kill -9 crash rounds with no acknowledged write lost; 2.03x LevelDB on missing keys" /></a>
   <a href="https://github.com/brindhas110404/Distributed-Banking-System-Paxos-2PC"><img src="assets/panel-banking.svg" width="49%" alt="banking-paxos-2pc: Paxos and two-phase commit in Go" /></a>
   <a href="https://github.com/brindhas110404/llm-gateway"><img src="assets/panel-gateway.svg" width="49%" alt="llm-gateway: one OpenAI-compatible endpoint with fallback across Gemini and Groq; 77% to 94% answered with 25% of calls failing, 2 ms overhead, cached plans 603 ms to 3 ms, 49 tests passing in CI" /></a>
