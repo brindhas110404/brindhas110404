@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/brindha-senthilkumar-465728360/"><img src="https://img.shields.io/badge/linkedin-0b0f19?style=for-the-badge&logo=linkedin&logoColor=79c0ff" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/brindhas110404/"><img src="https://img.shields.io/badge/linkedin-0b0f19?style=for-the-badge&logo=linkedin&logoColor=79c0ff" alt="LinkedIn" /></a>
   <a href="https://brindha-senthilkumar.vercel.app"><img src="https://img.shields.io/badge/portfolio-0b0f19?style=for-the-badge&logo=vercel&logoColor=c9d1d9" alt="Portfolio" /></a>
   <a href="Brindha_Senthilkumar_Resume.pdf"><img src="https://img.shields.io/badge/resume.pdf-0b0f19?style=for-the-badge&logo=readthedocs&logoColor=3fb950" alt="Resume" /></a>
   <a href="mailto:brindhas110404@gmail.com"><img src="https://img.shields.io/badge/email-0b0f19?style=for-the-badge&logo=gmail&logoColor=bc8cff" alt="Email" /></a>
@@ -14,7 +14,7 @@
 <img src="assets/p-now.svg" width="100%" alt="What I'm working on right now" />
 
 <p align="center">
-  <img src="assets/proc-table.svg" width="100%" alt="Right now: AI-MedInsight with Stony Brook Hospital at IRS Labs; TA for CSE 581; building an SSD health monitor in C++ and Qt" />
+  <img src="assets/proc-table.svg" width="100%" alt="Right now: AI-MedInsight with Stony Brook Hospital at IRS Labs; building an SSD health monitor in C++ and Qt; TA for CSE 581 finished Dec 2026" />
 </p>
 
 <img src="assets/p-services.svg" width="100%" alt="My projects" />
@@ -51,7 +51,7 @@ I wrote the Ring-AllReduce from scratch over gRPC. Training survived 200 injecte
 <img src="assets/p-log.svg" width="100%" alt="Experience" />
 
 <p align="center">
-  <img src="assets/career-log.svg" width="100%" alt="Career log: data science intern and software engineer intern at Social Friend, graduate research assistant at IRS Labs, teaching assistant for CSE 581, MS graduation May 2027" />
+  <img src="assets/career-log.svg" width="100%" alt="Career log: data science intern and software engineer intern at Social Friend, graduate research assistant at IRS Labs, teaching assistant for CSE 581 (Aug to Dec 2026), MS graduation May 2027" />
 </p>
 
 <img src="assets/p-stack.svg" width="100%" alt="Tools I use" />
